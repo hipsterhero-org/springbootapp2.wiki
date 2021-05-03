@@ -2,8 +2,7 @@
 
 Descrizione:
 
-Nella nostra architettura a microservizi il primo strato che andiamo a trvoare è il data layer.
-Il data layer è il primo server che si trova subito dopo il database.
+Il primo strato che incontriamo nell'architettura a microservizi è il data layer. Questo è il primo insieme di server ha la peculiarità di essere vicino al database.
 Per interfacciarci con postgresql abbiamo trovato una soluzione snella e rapida per esporre le tabelle a microservizi.
 Questo server si chiama PostgRest ed espone in automatico uno swagger e tutti gli endpoint, categorizzati per tabella.
 
