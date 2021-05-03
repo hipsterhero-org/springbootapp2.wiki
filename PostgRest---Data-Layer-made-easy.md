@@ -11,9 +11,16 @@ Non sarà più necessario quindi fare alcun sviluppo nè creare JPA entities e m
 
 Link utili:
 
-https://editor.swagger.io/
-https://postgrest.org/en/stable/ecosystem.html#example-apps
-https://github.com/PostgREST/postgrest
+* https://editor.swagger.io/
+* https://postgrest.org/en/stable/ecosystem.html#example-apps
+* https://github.com/PostgREST/postgrest
+
+
+**POC:**
+https://test-postgrest2.herokuapp.com/
+info: questo endpoint non fa parte di questo repository, per semplicità è stato deployato su un altra app.
 
 **NOTA**
 utilizzando postgrest button per heroku è fondamentale utilizzare la versione 7.0.0 e non la 7.0.1
+
+
