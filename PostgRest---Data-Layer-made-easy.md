@@ -18,9 +18,16 @@ Link utili:
 
 **POC:**
 https://test-postgrest2.herokuapp.com/
+una volta che appare lo swagger in formato json sul browser copiare ed incollarlo sul seguente link:
+https://editor.swagger.io/
+
+
 info: questo endpoint non fa parte di questo repository, per semplicità è stato deployato su un altra app.
 
 **NOTA**
 utilizzando postgrest button per heroku è fondamentale utilizzare la versione 7.0.0 e non la 7.0.1
+
+
+
 
 
