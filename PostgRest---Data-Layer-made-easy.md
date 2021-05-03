@@ -1,0 +1,19 @@
+## PostgRest - Data Layer made easy
+
+Descrizione:
+
+Nella nostra architettura a microservizi il primo strato che andiamo a trvoare è il data layer.
+Il data layer è il primo server che si trova subito dopo il database.
+Per interfacciarci con postgresql abbiamo trovato una soluzione snella e rapida per esporre le tabelle a microservizi.
+Questo server si chiama PostgRest ed espone in automatico uno swagger e tutti gli endpoint, categorizzati per tabella.
+
+Non sarà più necessario quindi fare alcun sviluppo nè creare JPA entities e mappature su POJO.
+
+Link utili:
+
+https://editor.swagger.io/
+https://postgrest.org/en/stable/ecosystem.html#example-apps
+https://github.com/PostgREST/postgrest
+
+**NOTA**
+utilizzando postgrest button per heroku è fondamentale utilizzare la versione 7.0.0 e non la 7.0.1
